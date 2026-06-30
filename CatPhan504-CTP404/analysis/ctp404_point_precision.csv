@@ -1,0 +1,9 @@
+node,platform,n_markings,n_unique_coords,dispersion_rms_mm,dispersion_sd_mm
+N1,iOS,9,1,0.0,0.0
+N1,visionOS,9,2,0.203,0.1196
+N2,iOS,9,1,0.0,0.0
+N2,visionOS,9,1,0.0,0.0
+N3,iOS,9,2,0.1535,0.1266
+N3,visionOS,9,2,0.1535,0.1266
+N4,iOS,9,1,0.0,0.0
+N4,visionOS,9,1,0.0,0.0

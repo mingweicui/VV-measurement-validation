@@ -1,0 +1,14 @@
+# Third-party data (redistribution rights unclear) — not committed; reproduce via
+# scripts/fetch_ctp404_demo.py, then verify with scripts/verify_checksums.py --check
+data/
+# RT Structure Set DICOM from the same external scan — same redistribution concern
+_non_image_objects/
+
+# DICOM-derived visualization (renders actual scan pixels) — conservatively excluded as
+# potential redistribution; reproducible via scripts/extract_ctp404_nodes.py
+analysis/*.png
+
+# Python / OS cruft
+__pycache__/
+*.pyc
+.DS_Store

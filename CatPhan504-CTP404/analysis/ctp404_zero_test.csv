@@ -1,0 +1,7 @@
+group,method,n,mean_error,sd,ci95_low,ci95_high,t,p,df,ci_contains_zero
+adjacent,unit-level,8,-0.0833,0.1054,-0.1715,0.0048,-2.2361,0.06043,7,1
+adjacent,naive-independent,24,-0.0833,0.1239,-0.1357,-0.031,-3.2938,0.00318,23,0
+diagonal,unit-level,4,-0.0933,0.043,-0.1618,-0.0249,-4.3377,0.02261,3,0
+diagonal,naive-independent,12,-0.0933,0.0835,-0.1464,-0.0403,-3.8728,0.0026,11,0
+combined,unit-level,12,-0.0867,0.0872,-0.1421,-0.0313,-3.4438,0.00549,11,0
+combined,naive-independent,36,-0.0867,0.1109,-0.1242,-0.0491,-4.687,4e-05,35,0

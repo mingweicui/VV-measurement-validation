@@ -1,0 +1,9 @@
+node,platform,n,pylinac_col,pylinac_row,dimension,mean_dev_mm,rms_dev_mm
+N1,iOS,9,205.4,203.81,xy (in-plane),0.3082,0.3082
+N1,visionOS,9,205.4,203.81,xy (in-plane),0.3844,0.41
+N2,iOS,9,307.69,203.33,xy (in-plane),0.3603,0.3603
+N2,visionOS,9,307.69,203.33,xy (in-plane),0.3603,0.3603
+N3,iOS,9,205.8,306.19,xy (in-plane),0.3785,0.3881
+N3,visionOS,9,205.8,306.19,xy (in-plane),0.4422,0.4522
+N4,iOS,9,308.17,305.56,xy (in-plane),0.4586,0.4586
+N4,visionOS,9,308.17,305.56,xy (in-plane),0.4586,0.4586

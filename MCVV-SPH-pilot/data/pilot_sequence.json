@@ -1,0 +1,286 @@
+[
+ {
+  "id": "PILOT-01",
+  "type": "distance",
+  "platform": "visionOS",
+  "batch": "pilot-vision",
+  "label": "pilot · visionOS · distance",
+  "file": "PILOT-01-ISO.nii.gz",
+  "n_points": 2,
+  "connect": "Place 2 markers in order — the segment between them.",
+  "points": [
+   {
+    "n": 1,
+    "label": "P1",
+    "role": "",
+    "tier": "above"
+   },
+   {
+    "n": 2,
+    "label": "P2",
+    "role": "",
+    "tier": "above"
+   }
+  ],
+  "seq": 1
+ },
+ {
+  "id": "PILOT-02",
+  "type": "angle",
+  "platform": "visionOS",
+  "batch": "pilot-vision",
+  "label": "pilot · visionOS · angle",
+  "file": "PILOT-02-ANI.nii.gz",
+  "n_points": 3,
+  "connect": "Place 3 markers in order; point 2 is the VERTEX, points 1 & 3 the ray ends.",
+  "points": [
+   {
+    "n": 1,
+    "label": "P3",
+    "role": "",
+    "tier": "left"
+   },
+   {
+    "n": 2,
+    "label": "P1",
+    "role": "vertex",
+    "tier": "left"
+   },
+   {
+    "n": 3,
+    "label": "P2",
+    "role": "",
+    "tier": "left"
+   }
+  ],
+  "seq": 2
+ },
+ {
+  "id": "PILOT-03",
+  "type": "path",
+  "platform": "visionOS",
+  "batch": "pilot-vision",
+  "label": "pilot · visionOS · path",
+  "file": "PILOT-03-ISO.nii.gz",
+  "n_points": 5,
+  "connect": "Place markers in order — OPEN polyline (do NOT close last→first).",
+  "points": [
+   {
+    "n": 1,
+    "label": "P1",
+    "role": "start",
+    "tier": "right"
+   },
+   {
+    "n": 2,
+    "label": "P2",
+    "role": "",
+    "tier": "right"
+   },
+   {
+    "n": 3,
+    "label": "P3",
+    "role": "",
+    "tier": "right"
+   },
+   {
+    "n": 4,
+    "label": "P4",
+    "role": "",
+    "tier": "right"
+   },
+   {
+    "n": 5,
+    "label": "P5",
+    "role": "",
+    "tier": "right"
+   }
+  ],
+  "seq": 3
+ },
+ {
+  "id": "PILOT-04",
+  "type": "perimeter",
+  "platform": "visionOS",
+  "batch": "pilot-vision",
+  "label": "pilot · visionOS · perimeter",
+  "file": "PILOT-04-ISO.nii.gz",
+  "n_points": 5,
+  "connect": "Place markers in order around a CLOSED loop (last connects to point 1).",
+  "points": [
+   {
+    "n": 1,
+    "label": "P4",
+    "role": "start",
+    "tier": "above"
+   },
+   {
+    "n": 2,
+    "label": "P3",
+    "role": "",
+    "tier": "above"
+   },
+   {
+    "n": 3,
+    "label": "P2",
+    "role": "",
+    "tier": "above"
+   },
+   {
+    "n": 4,
+    "label": "P1",
+    "role": "",
+    "tier": "above"
+   },
+   {
+    "n": 5,
+    "label": "P5",
+    "role": "",
+    "tier": "above"
+   }
+  ],
+  "seq": 4
+ },
+ {
+  "id": "PILOT-01",
+  "type": "distance",
+  "platform": "iOS",
+  "batch": "pilot-ios",
+  "label": "pilot · iOS · distance",
+  "file": "PILOT-01-ISO.nii.gz",
+  "n_points": 2,
+  "connect": "Place 2 markers in order — the segment between them.",
+  "points": [
+   {
+    "n": 1,
+    "label": "P1",
+    "role": "",
+    "tier": "above"
+   },
+   {
+    "n": 2,
+    "label": "P2",
+    "role": "",
+    "tier": "above"
+   }
+  ],
+  "seq": 5
+ },
+ {
+  "id": "PILOT-02",
+  "type": "angle",
+  "platform": "iOS",
+  "batch": "pilot-ios",
+  "label": "pilot · iOS · angle",
+  "file": "PILOT-02-ANI.nii.gz",
+  "n_points": 3,
+  "connect": "Place 3 markers in order; point 2 is the VERTEX, points 1 & 3 the ray ends.",
+  "points": [
+   {
+    "n": 1,
+    "label": "P3",
+    "role": "",
+    "tier": "left"
+   },
+   {
+    "n": 2,
+    "label": "P1",
+    "role": "vertex",
+    "tier": "left"
+   },
+   {
+    "n": 3,
+    "label": "P2",
+    "role": "",
+    "tier": "left"
+   }
+  ],
+  "seq": 6
+ },
+ {
+  "id": "PILOT-03",
+  "type": "path",
+  "platform": "iOS",
+  "batch": "pilot-ios",
+  "label": "pilot · iOS · path",
+  "file": "PILOT-03-ISO.nii.gz",
+  "n_points": 5,
+  "connect": "Place markers in order — OPEN polyline (do NOT close last→first).",
+  "points": [
+   {
+    "n": 1,
+    "label": "P1",
+    "role": "start",
+    "tier": "right"
+   },
+   {
+    "n": 2,
+    "label": "P2",
+    "role": "",
+    "tier": "right"
+   },
+   {
+    "n": 3,
+    "label": "P3",
+    "role": "",
+    "tier": "right"
+   },
+   {
+    "n": 4,
+    "label": "P4",
+    "role": "",
+    "tier": "right"
+   },
+   {
+    "n": 5,
+    "label": "P5",
+    "role": "",
+    "tier": "right"
+   }
+  ],
+  "seq": 7
+ },
+ {
+  "id": "PILOT-04",
+  "type": "perimeter",
+  "platform": "iOS",
+  "batch": "pilot-ios",
+  "label": "pilot · iOS · perimeter",
+  "file": "PILOT-04-ISO.nii.gz",
+  "n_points": 5,
+  "connect": "Place markers in order around a CLOSED loop (last connects to point 1).",
+  "points": [
+   {
+    "n": 1,
+    "label": "P4",
+    "role": "start",
+    "tier": "above"
+   },
+   {
+    "n": 2,
+    "label": "P3",
+    "role": "",
+    "tier": "above"
+   },
+   {
+    "n": 3,
+    "label": "P2",
+    "role": "",
+    "tier": "above"
+   },
+   {
+    "n": 4,
+    "label": "P1",
+    "role": "",
+    "tier": "above"
+   },
+   {
+    "n": 5,
+    "label": "P5",
+    "role": "",
+    "tier": "above"
+   }
+  ],
+  "seq": 8
+ }
+]

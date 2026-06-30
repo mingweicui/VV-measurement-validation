@@ -1,0 +1,20 @@
+VV-measurement-validation — Licensing summary
+
+This repository is dual-licensed. See the full license texts referenced below.
+
+  - Code — all `scripts/` and `tools/` — MIT.
+    Full text: LICENSE-CODE
+
+  - Self-built dataset content (MCVV-SPH, MCVV-SPH-pilot, MCVV-RPH: `data/`,
+    `measurements/`, `analysis/`, `execution_list*.json`, caliper ground-truth) —
+    Creative Commons Attribution 4.0 International (CC BY 4.0).
+    Full text: LICENSE-DATA
+
+  - Third-party data (CatPhan504-CTP404) — NOT redistributed in this repository;
+    governed by its original upstream license.
+    See: CatPhan504-CTP404/README.md
+
+SPDX-License-Identifier: MIT AND CC-BY-4.0
+
+Attribution for the dataset content is satisfied by the academic citation in
+CITATION.cff.

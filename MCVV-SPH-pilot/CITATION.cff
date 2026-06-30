@@ -1,0 +1,29 @@
+# Status: results under peer review; citation details to be finalized upon acceptance.
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the associated paper and dataset below."
+type: dataset
+title: "MCVV-SPH-pilot — VoxelVision Synthetic Phantom (systematic pilot run)"
+abstract: "A small, self-contained pilot-run synthetic-phantom subset used to gate the full MCVV-SPH measurement pipeline (generation, import, baked-label localization, marker placement, measurement, export) before the formal dataset."
+authors:
+  - family-names: "Cui"
+    given-names: "Mingwei"
+license:
+  - MIT
+  - CC-BY-4.0
+# version:         "[VERSION — to be set at release]"
+# date-released:   "[DATE — to be set at release, YYYY-MM-DD]"
+doi: "10.5281/zenodo.21029537"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21029538"
+    description: "Version DOI (v1) of this Zenodo deposit"
+# repository-code: "[REPO_URL — to be added at publication]"
+preferred-citation:
+  type: article
+  title: "[PAPER_TITLE — to be added upon publication]"
+  authors:
+    - family-names: "Cui"
+      given-names: "Mingwei"
+  # journal: "[JOURNAL — to be added upon acceptance]"
+  year: 2026
+  notes: "[PAPER_CITATION — to be added upon publication]"

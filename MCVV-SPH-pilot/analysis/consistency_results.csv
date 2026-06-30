@@ -1,0 +1,6 @@
+target_id,type,condition,variant,spacing,truth,measured,unit,error,abs_error,rel_error_pct,tost_margin,within_TOST,created
+PILOT-01,distance,C1,ISO,iso,27.9643,27.7,mm,-0.2643,0.2643,-0.945,0.866,1,2026-06-15 09:53:23
+PILOT-02,angle,C2,ANI,aniso,90.0,91.5,deg,1.5,1.5,1.667,2.481,1,2026-06-15 09:56:01
+PILOT-02,angle,iso-pair(C1/C3/C4),ISO,iso,90.0,89.2,deg,-0.8,0.8,-0.889,1.7543,1,2026-06-15 11:32:26
+PILOT-03,path,C3,ISO,iso,44.2379,44.7,mm,0.4621,0.4621,1.045,1.7321,1,2026-06-15 09:58:04
+PILOT-04,perimeter,C4,ISO,iso,50.585,49.6,mm,-0.985,0.985,-1.947,1.9365,1,2026-06-15 11:34:44

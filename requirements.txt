@@ -1,0 +1,14 @@
+# Python dependencies for VV-measurement-validation.
+# Tested with Python 3.14; version floors below are the tested versions.
+
+# Core (used across all dataset analysis/generation)
+numpy>=2.4
+scipy>=1.17
+
+# CatPhan504-CTP404 tier only (fetch / verify / extract from the DICOM scan)
+pydicom>=2.4
+pylinac>=3.45
+
+# tools/phantom_toolkit only — required by aniso_physsphere.py's __main__ sample render,
+# NOT by phys_sphere_voxels() used in dataset generation
+matplotlib>=3.10
