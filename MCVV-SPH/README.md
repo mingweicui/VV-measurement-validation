@@ -25,7 +25,7 @@ is defined as rotation-invariant analytic scalars derived from the target geomet
 
 | Path | Contents |
 |---|---|
-| `scripts/` | Deterministic, fixed-seed code: `generate_vv_sph.py` (builds the 130 volumes), `gen_execution_list.py` (570-entry blinded sequence + fatigue sentinels), `analyze_vv_sph.py` (truth recomputation + consistency / TOST / ICC), `robustness_drift.py`, `compute_acquisition_time.py` |
+| `scripts/` | Deterministic, fixed-seed code: `generate_vv_sph.py` (builds the 130 volumes), `gen_execution_list.py` (570-entry blinded sequence + fatigue sentinels), `analyze_vv_sph.py` (truth recomputation + consistency / TOST / ICC), `robustness_drift.py`, `compute_acquisition_time.py`, `tost_clinical_margin.py` (dual-bound clinical-tolerance TOST sensitivity check → `paired_tost_clinical.csv`), `obliquity_partition_tost.py` (axis-aligned vs strongly-oblique two-group equivalence, Fig 6 / §III-B), `peraxis_placement.py` (depth-vs-in-plane per-axis placement-error structure, Fig 9 / §III-C) |
 | `data/` | 130 single-target NIfTI volumes at 256³ (100 `-ISO` + 30 paired `-ANI`), plus `MCVV-SPH_metadata.csv` (one row per file, no truth scalar) and `MCVV-SPH_points.csv` (per-point sphere-center voxel coordinates) |
 | `data_nrrd_subset/` | Format-consistency subset — 5 targets (9 NRRD files) re-exported in NRRD to confirm format portability |
 | `measurements/` | On-device VoxelVision export CSVs, organized by round/batch |
@@ -73,6 +73,9 @@ breaks the blinding.
 python scripts/generate_vv_sph.py      # 130 NIfTI + metadata (reads tools/phantom_toolkit/data)
 python scripts/gen_execution_list.py   # blinded execution_list.json
 python scripts/analyze_vv_sph.py       # truth recomputation + consistency / TOST / ICC -> analysis/
+python scripts/tost_clinical_margin.py # dual-bound clinical-tolerance TOST -> analysis/paired_tost_clinical.csv
+python scripts/obliquity_partition_tost.py  # obliquity two-group equivalence (Fig 6) -> analysis/
+python scripts/peraxis_placement.py    # depth-vs-in-plane per-axis structure (Fig 9) -> analysis/
 ```
 
 ## Licensing

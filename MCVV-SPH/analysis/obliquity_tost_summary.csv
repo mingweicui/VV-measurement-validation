@@ -1,0 +1,2 @@
+n_axis_aligned,n_strongly_oblique,mean_axis_aligned,mean_strongly_oblique,sd_axis_aligned,sd_strongly_oblique,diff,ci90_lo,ci90_hi,margin_voxel,tost_p,equivalent,cohen_d,mannwhitney_p_refonly
+9,31,0.1926,0.2102,0.1188,0.0866,0.0176,-0.059,0.0943,0.866,4.813850717621376e-10,True,0.1868,0.517

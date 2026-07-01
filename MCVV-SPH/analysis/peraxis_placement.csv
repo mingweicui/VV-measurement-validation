@@ -1,0 +1,7 @@
+platform,axis,role,n_markers,rms_mm,signed_mean_mm,depth_inplane_rms_ratio
+visionOS,vv_j,depth,1272,0.4395,0.2048,1.4642
+visionOS,vv_i,in_plane,1272,0.3261,0.2111,1.4642
+visionOS,vv_k,in_plane,1272,0.2718,0.1478,1.4642
+iPhone,vv_j,depth,295,0.4013,0.1356,1.5085
+iPhone,vv_i,in_plane,295,0.2521,0.1237,1.5085
+iPhone,vv_k,in_plane,295,0.2792,0.1525,1.5085

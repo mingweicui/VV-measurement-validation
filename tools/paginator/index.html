@@ -23,10 +23,14 @@
   .modebtn.on{color:var(--accent);border-color:var(--accent);font-weight:800;}
   #bar{height:8px;background:var(--line);flex:0 0 auto;}
   #bar>div{height:100%;background:var(--accent);width:0%;transition:width .12s ease;}
-  #top{flex:0 0 auto;display:flex;justify-content:space-between;align-items:center;
+  #top{flex:0 0 auto;display:flex;justify-content:flex-end;align-items:center;
        padding:12px 168px 2px 36px;font-size:clamp(13px,1.7vw,22px);color:var(--dim);}
-  #cond{font-weight:800;letter-spacing:1px;padding:5px 16px;border-radius:10px;background:var(--card);
-        border:2px solid var(--accent);color:var(--accent);font-size:clamp(15px,2vw,28px);}
+  #seqrow{display:flex;align-items:center;justify-content:center;gap:clamp(12px,2vw,28px);}
+  #cond{font-weight:800;letter-spacing:1px;padding:5px 16px;border-radius:11px;background:var(--card);
+        border:2px solid var(--accent);color:var(--accent);font-size:clamp(18px,2.6vw,40px);white-space:nowrap;}
+  #samefile{display:none;}
+  #samefile.show{display:inline-block;background:var(--vertex);color:#1a1200;font-weight:800;
+        border-radius:9px;padding:4px 14px;font-size:clamp(12px,1.7vw,22px);letter-spacing:.4px;}
   #rinfo{text-align:right;font-size:clamp(12px,1.5vw,20px);}
   #rinfo .sent{color:var(--sent);font-weight:800;}
   #main{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;align-items:center;
@@ -48,10 +52,10 @@
   #rep .dot{display:inline-block;width:.7em;height:.7em;border-radius:50%;border:2px solid var(--dim);margin:0 3px;vertical-align:middle;}
   #rep .dot.on{background:var(--accent);border-color:var(--accent);}
   #placeholder{font-size:clamp(18px,2.6vw,34px);color:var(--dim);max-width:80%;line-height:1.5;}
-  #bottom{flex:0 0 auto;display:flex;justify-content:space-between;align-items:center;
+  #bottom{flex:0 0 auto;display:flex;justify-content:center;align-items:center;
           padding:6px 36px 18px;font-size:clamp(15px,1.9vw,28px);color:var(--dim);}
-  #count{font-variant-numeric:tabular-nums;font-weight:800;color:var(--fg);font-size:clamp(22px,3.2vw,50px);}
-  #count small{color:var(--dim);font-weight:500;font-size:.5em;}
+  #count{font-variant-numeric:tabular-nums;font-weight:800;color:var(--fg);font-size:clamp(18px,2.4vw,36px);letter-spacing:1px;opacity:.9;}
+  #count small{color:var(--dim);font-weight:500;font-size:.7em;}
   #hint{font-size:clamp(12px,1.5vw,18px);}
   kbd{background:var(--card);border:1px solid var(--line);border-bottom-width:3px;border-radius:6px;padding:2px 9px;margin:0 2px;font-family:inherit;}
   #flash{position:fixed;inset:0;background:var(--bg);display:flex;flex-direction:column;justify-content:center;
@@ -85,11 +89,12 @@
     <span style="margin-left:14px;color:var(--dim);font-size:.8em">MCVV-PH paginator · offline · no coordinates</span>
   </div>
   <div id="bar"><div></div></div>
-  <div id="top"><div id="cond">&mdash;</div><div id="rinfo"></div></div>
+  <div id="top"><div id="rinfo"></div></div>
   <div id="main">
     <div id="entry" style="width:100%;display:flex;flex-direction:column;align-items:center;gap:inherit">
+      <div id="seqrow"><div id="count"></div><div id="cond">&mdash;</div></div>
       <div id="id">&mdash;</div>
-      <div id="typerow"><div id="type">&mdash;</div><div id="file"></div></div>
+      <div id="typerow"><div id="type">&mdash;</div><div id="file"></div><div id="samefile"></div></div>
       <div id="connect"></div>
       <div id="pts"></div>
       <div id="rep"></div>
@@ -97,7 +102,6 @@
     <div id="placeholder" style="display:none"></div>
   </div>
   <div id="bottom">
-    <div id="count"></div>
     <div id="hint"><kbd>Space</kbd>/<kbd>&rarr;</kbd> Next &nbsp;<kbd>&larr;</kbd> Prev &nbsp;
       <kbd>G</kbd> Go to &nbsp;<kbd>Home</kbd>/<kbd>End</kbd> First/Last &nbsp;<kbd>F</kbd> Fullscreen &nbsp;progress auto-saved</div>
   </div>
@@ -140,6 +144,9 @@ function render(prevBatch){
   $("id").textContent=e.id;
   $("type").textContent=TYPE_LABEL[e.type]||e.type.toUpperCase();
   $("file").textContent=e.file;
+  { const pe=i>0?seq[i-1]:null, same=!!(pe&&pe.file&&e.file&&pe.file===e.file);
+    $("samefile").textContent = same ? "⚠ Same file as the previous test — mark again, don't skip" : "";
+    $("samefile").classList.toggle("show", same); }
   $("connect").textContent=e.connect;
   $("pts").innerHTML=e.points.map(p=>{const cls=p.role?(" "+p.role):"";
     const role=p.role?`<div class="role">${ROLE_LABEL[p.role]}</div>`:"";
