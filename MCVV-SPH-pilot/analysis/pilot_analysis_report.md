@@ -10,7 +10,7 @@
 > Script: `scripts/analyze_pilot.py` (prototype of the formal MCVV-SPH analysis script).
 > Reads only `measurements/`; writes to `analysis/`.
 
-## TOST bound = unified parameterization formula (spec §5.1)
+## TOST bound = unified parameterization formula
 δ = √(sₓ²+s_y²+s_z²) (iso 0.866 / aniso 1.225); Distance = δ; Path (N points) = δ√(N−1);
 Perimeter (N points) = δ√N; Angle = (√2·δ/L_min)·(180/π), L_min = 40 mm. The threshold is
 computed per target from spacing + segment count (not looked up as a fixed value).

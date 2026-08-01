@@ -41,7 +41,7 @@ ANA = os.path.abspath(os.path.join(HERE, "..", "analysis"))
 os.makedirs(ANA, exist_ok=True)
 L_MIN_MM = 40.0
 SPACING = {"ISO": (0.5, 0.5, 0.5), "ANI": (0.5, 0.5, 1.0)}
-# Monte-Carlo tightening factor band for the angle bound (spec §5.1; 0.61–0.98x of the
+# Monte-Carlo tightening factor band for the angle bound (0.61–0.98x of the
 # conservative closed form). Reserved double-bound reporting (internal-review item).
 ANGLE_MC_BAND = (0.61, 0.98)
 
@@ -59,7 +59,7 @@ TF = {"distance": truth_distance, "angle": truth_angle, "path": truth_path, "per
 
 
 def tost_margin(typ, sp, n_points):
-    """Unified parametric TOST (spec §5.1): delta = voxel-space diagonal."""
+    """Unified parametric TOST: delta = voxel-space diagonal."""
     delta = float(np.sqrt(sum(s * s for s in sp)))
     if typ == "distance": return delta
     if typ == "path": return delta * np.sqrt(n_points - 1)

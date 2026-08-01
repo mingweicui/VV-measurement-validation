@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Per-axis placement-error structure: depth vs in-plane (manuscript Figure 9 / Section III-C).
+"""Per-axis placement-error structure: depth vs in-plane.
 
 Resolves each single-marker placement deviation along the three volume axes to expose the
 STRUCTURE of the sub-millimeter residual: depth aiming (device fore-and-aft) vs in-plane cursor

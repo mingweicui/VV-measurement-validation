@@ -57,6 +57,9 @@ python scripts/extract_ctp404_nodes.py     # node centroids (N1–N4) + orientat
 python scripts/gen_ctp404_execution_list.py
 python scripts/analyze_ctp404.py           # nominal-referenced trueness -> analysis/
 python scripts/ctp404_stats.py             # zero-offset test + single-point precision/accuracy
+python scripts/analyze_index_vs_continuous.py   # continuous stored coordinate vs exported voxel
+                                                # index, against the off-lattice nominal; also
+                                                # verifies why the synthetic level is excluded
 ```
 
 Only `fetch` / `verify_*` / `extract` need the raw scan; the trueness analysis is

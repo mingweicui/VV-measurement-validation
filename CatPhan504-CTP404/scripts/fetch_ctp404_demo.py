@@ -3,8 +3,7 @@
 
 PURPOSE
     Acquire an open-source, real-scan CT phantom dataset for the "ideal-endpoint" tier of
-    the three-level external-validity gradient (see methodology_decision_phantom_strategy.md
-    section 9.4). CTP404 carries four acrylic nodes at a precise nominal 50 mm spacing; their
+    the three-level external-validity gradient. CTP404 carries four acrylic nodes at a precise nominal 50 mm spacing; their
     node-centroid distances serve as an unambiguous, multi-distance real-CT ground truth that
     complements the anatomical-feature RPH airway phantom.
 

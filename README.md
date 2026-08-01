@@ -1,11 +1,10 @@
 # VV-measurement-validation — VoxelVision Measurement-Accuracy Validation
 
-Data and tools for a research study validating the **measurement accuracy of VoxelVision** in its
-*tracked-mode* interaction paradigm for volumetric medical-image measurement
-(distance / angle / path / perimeter). Built and maintained by **Mingwei Cui**.
+Data and tools for a research study validating the **measurement accuracy of VoxelVision** in its *tracked-mode* interaction paradigm for volumetric medical-image measurement (distance / angle / path / perimeter). Built and maintained by **Mingwei Cui**.
 
-This container holds **two distinct classes of dataset**, kept separate because their **ownership
-and redistribution rights differ**:
+Every measurement here was produced with **VoxelVision v1.2.1** — <https://apps.apple.com/app/voxelvision/id6762214194> — on a head-mounted display (Apple Vision Pro, visionOS 26) and a handheld device (iPhone 17 Pro Max, iOS 26). The instrument was therefore invariant across every dataset in this repository.
+
+This container holds **two distinct classes of dataset**, kept separate because their **ownership and redistribution rights differ**:
 
 ## Repository layout
 

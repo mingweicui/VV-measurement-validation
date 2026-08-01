@@ -1,0 +1,14 @@
+test,primitive,form,n,sd,se,bound,bound_over_se,df,power_analytic,power_simulated
+paired C1_vs_C2,distance,paired TOST,12,0.2532,0.0731,1.2247,16.76,11,1.0,1.0
+paired C1_vs_C2,angle,paired TOST,9,0.4183,0.1394,2.481,17.79,8,1.0,1.0
+paired C1_vs_C2,path,paired TOST,5,0.8186,0.3661,2.1213,5.79,4,0.9785,0.9968
+paired C1_vs_C2,perimeter,paired TOST,4,0.3774,0.1887,2.4495,12.98,3,0.9982,1.0
+paired C1_vs_C3,distance,paired TOST,12,0.29,0.0837,0.866,10.34,11,1.0,1.0
+paired C1_vs_C3,angle,paired TOST,9,0.2934,0.0978,1.7543,17.94,8,1.0,1.0
+paired C1_vs_C3,path,paired TOST,5,0.7775,0.3477,1.5,4.31,4,0.9055,0.9334
+paired C1_vs_C3,perimeter,paired TOST,4,0.3967,0.1984,1.7321,8.73,3,0.9922,1.0
+paired C1_vs_C4,distance,paired TOST,12,0.1771,0.0511,0.866,16.94,11,1.0,1.0
+paired C1_vs_C4,angle,paired TOST,9,0.1462,0.0487,1.7543,36.0,8,1.0,1.0
+paired C1_vs_C4,path,paired TOST,5,0.5693,0.2546,1.5,5.89,4,0.9802,0.9976
+paired C1_vs_C4,perimeter,paired TOST,4,0.3854,0.1927,1.7321,8.99,3,0.993,1.0
+obliquity axis-aligned vs strongly oblique,distance,two-sample Welch TOST,40,0.104,0.0425,0.866,20.35,10.6,1.0,1.0

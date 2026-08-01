@@ -25,7 +25,7 @@ is defined as rotation-invariant analytic scalars derived from the target geomet
 
 | Path | Contents |
 |---|---|
-| `scripts/` | Deterministic, fixed-seed code: `generate_vv_sph.py` (builds the 130 volumes), `gen_execution_list.py` (570-entry blinded sequence + fatigue sentinels), `analyze_vv_sph.py` (truth recomputation + consistency / TOST / ICC), `robustness_drift.py`, `compute_acquisition_time.py`, `tost_clinical_margin.py` (dual-bound clinical-tolerance TOST sensitivity check → `paired_tost_clinical.csv`), `obliquity_partition_tost.py` (axis-aligned vs strongly-oblique two-group equivalence, Fig 6 / §III-B), `peraxis_placement.py` (depth-vs-in-plane per-axis placement-error structure, Fig 9 / §III-C) |
+| `scripts/` | Deterministic, fixed-seed code: `generate_vv_sph.py` (builds the 130 volumes), `gen_execution_list.py` (570-entry blinded sequence + fatigue sentinels), `analyze_vv_sph.py` (truth recomputation + consistency / TOST / ICC), `robustness_drift.py`, `compute_acquisition_time.py`, `tost_clinical_margin.py` (dual-bound clinical-tolerance TOST sensitivity check → `paired_tost_clinical.csv`), `obliquity_partition_tost.py` (axis-aligned vs strongly-oblique two-group equivalence → `obliquity_partition.csv`, `obliquity_tost_summary.csv`), `peraxis_placement.py` (depth-vs-in-plane per-axis placement-error structure → `peraxis_placement.csv`), `permissible_limit.py` (containment of the error within its declared per-object limit: two-sided statistical tolerance limit on E/Delta with random-effects variance components and Welch-Satterthwaite degrees of freedom → `permissible_limit.csv`), `achieved_power.py` (achieved power of the twelve paired TOSTs and the obliquity Welch TOST against their own bounds → `achieved_power.csv`) |
 | `data/` | 130 single-target NIfTI volumes at 256³ (100 `-ISO` + 30 paired `-ANI`), plus `MCVV-SPH_metadata.csv` (one row per file, no truth scalar) and `MCVV-SPH_points.csv` (per-point sphere-center voxel coordinates) |
 | `data_nrrd_subset/` | Format-consistency subset — 5 targets (9 NRRD files) re-exported in NRRD to confirm format portability |
 | `measurements/` | On-device VoxelVision export CSVs, organized by round/batch |
@@ -74,8 +74,13 @@ python scripts/generate_vv_sph.py      # 130 NIfTI + metadata (reads tools/phant
 python scripts/gen_execution_list.py   # blinded execution_list.json
 python scripts/analyze_vv_sph.py       # truth recomputation + consistency / TOST / ICC -> analysis/
 python scripts/tost_clinical_margin.py # dual-bound clinical-tolerance TOST -> analysis/paired_tost_clinical.csv
-python scripts/obliquity_partition_tost.py  # obliquity two-group equivalence (Fig 6) -> analysis/
-python scripts/peraxis_placement.py    # depth-vs-in-plane per-axis structure (Fig 9) -> analysis/
+python scripts/obliquity_partition_tost.py  # obliquity two-group equivalence -> analysis/
+python scripts/peraxis_placement.py    # depth-vs-in-plane per-axis structure -> analysis/
+python scripts/permissible_limit.py    # error vs its declared limit: tolerance limit L/Delta,
+                                       # variance components, Satterthwaite df, normality test;
+                                       # carries a self-test of the tolerance factor -> analysis/
+python scripts/achieved_power.py       # achieved power of all 13 equivalence tests against
+                                       # their own bounds; analytic + simulated, cross-checked
 ```
 
 ## Licensing

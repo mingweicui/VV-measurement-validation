@@ -15,8 +15,8 @@ paired_tost.csv, so this script reads that file and adds the clinical columns pl
 verbatim from their source.
 
 Two clinical variants are reported:
-  * clin_direct  -- the flat 2.0 mm / 2.0 deg tolerance applied to every primitive. This is
-                    the column tabulated as "Clinical p" in manuscript Table 3.
+  * clin_direct  -- the flat 2.0 mm / 2.0 deg tolerance applied to every primitive, i.e. the
+                    clinical bound taken as-is, without geometric propagation.
   * clin_scaled  -- the same clinical base propagated through each cumulative primitive's
                     sqrt-segment factor (path x sqrt(N-1), perimeter x sqrt(N); distance and
                     angle unscaled), reported for completeness alongside the direct bound.
@@ -73,7 +73,7 @@ def main():
         mean, sd, n = float(r["mean_diff"]), float(r["sd"]), int(r["n"])
         margin_vox, p_vox, equiv_vox = float(r["margin"]), float(r["p"]), r["equiv"] == "True"
         lo, hi = ci90(mean, sd, n)
-        # clin_direct: flat clinical bound (Table 3 "Clinical p")
+        # clin_direct: flat clinical bound, no geometric propagation
         md = CLIN_DIRECT[typ]
         p_md, eq_md = tost_p(mean, sd, n, md)
         # clin_scaled: clinical base propagated through the same sqrt-segment factor as the

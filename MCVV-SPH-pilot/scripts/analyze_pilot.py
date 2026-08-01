@@ -28,7 +28,7 @@ MEAS = os.path.abspath(os.path.join(HERE, "..", "measurements"))
 ANA = os.path.abspath(os.path.join(HERE, "..", "analysis"))
 os.makedirs(ANA, exist_ok=True)
 
-# TOST equivalence margins — UNIFIED PARAMETRIC FORMULA (spec §5.1):
+# TOST equivalence margins — UNIFIED PARAMETRIC FORMULA:
 #   delta = sqrt(sx^2+sy^2+sz^2)  (single-point localization = voxel-space diagonal)
 #   distance:  delta
 #   path  (N pts, N-1 segs):  delta*sqrt(N-1)   (independent errors -> sqrt accumulation)

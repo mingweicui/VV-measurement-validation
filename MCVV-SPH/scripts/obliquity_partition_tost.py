@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Obliquity partition + two-group equivalence (manuscript Figure 6 / Section III-B).
+"""Obliquity partition + two-group equivalence.
 
 Tests whether per-target distance trueness is equivalent between axis-aligned and strongly
 oblique target geometry under the primary condition C1 -- i.e. whether geometric fidelity is

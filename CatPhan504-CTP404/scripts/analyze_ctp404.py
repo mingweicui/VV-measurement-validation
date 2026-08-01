@@ -2,7 +2,7 @@
 """CatPhan504-CTP404 ideal-endpoint trueness (tier 2 of the external-validity gradient).
 
 PURPOSE
-    CTP404 is the "ideal-endpoint" tier (methodology_decision_phantom_strategy.md section 9.4):
+    CTP404 is the "ideal-endpoint" tier of the three-level external-validity gradient:
     four square holes at a precise 50 mm on-center spacing, geometrically unambiguous node
     centroids — in deliberate contrast to the RPH hollow-cylinder center ambiguity. This script
     measures VV distance TRUENESS against the official nominal spacing and reports it alongside

@@ -2,7 +2,7 @@
 """Verify the fetched CatPhan504 / CTP404 dataset is real, complete, and parseable.
 
 Confirms the data acquired by fetch_ctp404_demo.py is a usable real-CT distance ground truth
-for the ideal-endpoint tier (methodology_decision_phantom_strategy.md section 9.4):
+for the ideal-endpoint tier of the three-level external-validity gradient:
     - runs pylinac CatPhan504.analyze()
     - prints DICOM count, in-plane size, pixel spacing, slice thickness, modality
     - reports the CTP404 geometry: Geometric Line Average (mm), Geometry Passed, and the

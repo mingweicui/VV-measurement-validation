@@ -1,9 +1,6 @@
 # CatPhan CTP404 — Open-Source CT Ground-Truth Provenance
 
-> Ideal-endpoint tier of the three-level external-validity gradient. See
-> `_VV Article/methodology_decision_phantom_strategy.md` section 9.4. CTP404 provides an
-> unambiguous, multi-distance real-CT distance ground truth (node centroids at a precise
-> nominal 50 mm spacing) that complements the anatomical-feature RPH airway phantom.
+> Ideal-endpoint tier of the three-level external-validity gradient. CTP404 provides an unambiguous, multi-distance real-CT distance ground truth (node centroids at a precise nominal 50 mm spacing) that complements the anatomical-feature RPH airway phantom.
 
 ## 1. Data source
 

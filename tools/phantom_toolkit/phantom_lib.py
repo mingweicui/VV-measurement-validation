@@ -59,7 +59,7 @@ SPACING_ANISO = (0.5, 0.5, 1.0)
 # positioning ambiguity), used for the angle error-propagation bound. = sqrt(0.5^2 * 3).
 SIGMA_LOC_MM = float(np.sqrt(sum(s * s for s in SPACING_ISO)))   # 0.8660 mm
 
-# Angle target minimum arm length (spec §3.6 hard constraint).
+# Angle target minimum arm length (hard constraint of the phantom design).
 ANGLE_LMIN_MM = 40.0
 
 

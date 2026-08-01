@@ -2,8 +2,8 @@
 """Generate the CTP404 execution sequence (ideal-endpoint tier).
 
 PURPOSE
-    CTP404 is the "ideal-endpoint" tier of the three-level external-validity gradient
-    (methodology_decision_phantom_strategy.md section 9.4). The CTP404 module carries four
+    CTP404 is the "ideal-endpoint" tier of the three-level external-validity gradient.
+    The CTP404 module carries four
     acrylic holes arranged in a square at a precise 50 mm on-center spacing (official
     The Phantom Laboratory spec; one hole holds a Teflon pin for orientation only, which does
     not affect the inter-hole distances). The hole centers are geometrically unambiguous
